@@ -1,0 +1,6 @@
+2026-11-28T20:22:51Z INFO Logging to /tmp/logs/update_2026-11-28T20-22-51Z.log.
+2026-11-28T20:22:51Z INFO Update valid-nwb-file-to-array-sizes (base directory /tmp).
+2026-11-28T20:25:38Z INFO Processing 0 items (222738 already recorded).
+2026-11-28T20:26:15Z INFO Wrote 222738 records to /tmp/derivatives/valid_nwb_file_to_array_sizes.zarr (0 new, 0 failed) in 0.0 min (peak memory 387 MiB).
+2026-11-28T20:26:15Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
+2026-11-28T20:26:15Z INFO Progress: 222,698 of 222,698 candidates recorded (100.0%).
