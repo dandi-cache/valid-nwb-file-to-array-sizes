@@ -1,0 +1,24 @@
+2026-11-29T07:45:03Z INFO Logging to /tmp/logs/update_2026-11-29T07-45-03Z.log.
+2026-11-29T07:45:03Z INFO Update valid-nwb-file-to-array-sizes (base directory /tmp).
+2026-11-29T07:47:46Z INFO Processing 18 items (222738 already recorded).
+2026-11-29T07:47:55Z INFO [1/18] 237c7e57-1316-4822-98cf-43db85a03876: 118 arrays, 0.4 MB stored; 9.4 s; peak memory 388 MiB.
+2026-11-29T07:47:56Z INFO [2/18] 2363c77f-a8c1-4af0-aece-8eb4bbd58475: 118 arrays, 0.5 MB stored; 9.4 s; peak memory 388 MiB.
+2026-11-29T07:47:56Z INFO [3/18] 23ae0410-e034-4e8a-874c-bc6afb6cd884: 118 arrays, 0.3 MB stored; 9.6 s; peak memory 388 MiB.
+2026-11-29T07:47:56Z INFO [4/18] 27ae3565-1452-4916-b001-175ba22749c7: 118 arrays, 0.4 MB stored; 9.7 s; peak memory 388 MiB.
+2026-11-29T07:47:56Z INFO [5/18] 2394d3d8-43c7-4978-b716-a1d844cf6362: 118 arrays, 0.3 MB stored; 9.7 s; peak memory 388 MiB.
+2026-11-29T07:47:56Z INFO [6/18] 2916691e-f123-4dbb-91d2-a52862068a8b: 118 arrays, 0.3 MB stored; 9.7 s; peak memory 388 MiB.
+2026-11-29T07:47:56Z INFO [7/18] 23a5090a-b0e3-4adb-8d7e-1a5157d158d6: 119 arrays, 0.4 MB stored; 9.9 s; peak memory 388 MiB.
+2026-11-29T07:47:58Z INFO [8/18] 2419f0de-f360-401c-a955-260f127a5a7c: 180 arrays, 15650.2 MB stored; 11.8 s; peak memory 388 MiB.
+2026-11-29T07:48:02Z INFO [9/18] 3f9bed29-3f7e-4001-a288-a864c4eebc2c: 75 arrays, 7501.7 MB stored; 6.3 s; peak memory 388 MiB.
+2026-11-29T07:48:04Z INFO [10/18] 296315da-58db-485e-ada5-2e98a85bb47b: 118 arrays, 0.4 MB stored; 8.3 s; peak memory 388 MiB.
+2026-11-29T07:48:04Z INFO [11/18] 5984631d-73af-4042-913b-0350592f9ca5: 117 arrays, 0.3 MB stored; 8.0 s; peak memory 388 MiB.
+2026-11-29T07:48:04Z INFO [12/18] 47c420fd-8faa-43d6-95d2-d8f85dd95d96: 118 arrays, 0.4 MB stored; 8.2 s; peak memory 388 MiB.
+2026-11-29T07:48:04Z INFO [13/18] 42f873cf-2d61-4497-b89e-262d517b3ca8: 118 arrays, 0.3 MB stored; 8.4 s; peak memory 388 MiB.
+2026-11-29T07:48:04Z INFO [14/18] 4aa8814f-0179-4cbe-87db-2e1bf016e78c: 119 arrays, 0.3 MB stored; 8.5 s; peak memory 388 MiB.
+2026-11-29T07:48:05Z INFO [15/18] 5e8efb02-7752-464b-8c08-f2d26e90d063: 118 arrays, 0.2 MB stored; 7.5 s; peak memory 388 MiB.
+2026-11-29T07:48:09Z INFO [16/18] 61205862-7715-4a5e-95bc-a191a401fdc8: 118 arrays, 0.3 MB stored; 7.6 s; peak memory 388 MiB.
+2026-11-29T07:48:10Z INFO [17/18] 515d4e10-fc3f-496d-897a-9845e71bf029: 72 arrays, 8989.4 MB stored; 14.2 s; peak memory 388 MiB.
+2026-11-29T07:48:11Z INFO [18/18] 706870ea-90f4-45f6-9344-031f1a61dedb: 118 arrays, 0.3 MB stored; 7.5 s; peak memory 388 MiB.
+2026-11-29T07:48:56Z INFO Wrote 222756 records to /tmp/derivatives/valid_nwb_file_to_array_sizes.zarr (18 new, 0 failed) in 0.4 min (peak memory 388 MiB).
+2026-11-29T07:48:56Z INFO Batch summary: considered=18 new=18 failed=0 left=0 stopped=none
+2026-11-29T07:48:56Z INFO Progress: 222,715 of 222,715 candidates recorded (100.0%).
