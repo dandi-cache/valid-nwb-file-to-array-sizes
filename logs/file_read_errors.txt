@@ -222057,3 +222057,24 @@ Traceback (most recent call last):
 WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
 
 
+Error while reading the NWB file for `2f0c6b0f-dc77-4f99-8291-40182bb7c33d`!
+
+<class '__main__.WalkFailed'>: not_hdf5: no blob under this content ID; a Zarr asset
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 557, in _process
+    return measure_file(content_id, item, progress=progress)
+  File "/workspace/code/update.py", line 524, in measure_file
+    record = dandi_cache.run_isolated(
+        walk,
+    ...<2 lines>...
+        start_method="spawn",
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_isolation.py", line 83, in run_isolated
+    raise value
+WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
+
+
