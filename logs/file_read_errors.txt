@@ -222204,3 +222204,129 @@ Traceback (most recent call last):
 WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
 
 
+Error while reading the NWB file for `60dc0d83-557a-45c0-a5a6-0fd8ffdcb98d`!
+
+<class '__main__.WalkFailed'>: not_hdf5: no blob under this content ID; a Zarr asset
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 288, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 557, in _process
+    return measure_file(content_id, item, progress=progress)
+  File "/workspace/code/update.py", line 524, in measure_file
+    record = dandi_cache.run_isolated(
+        walk,
+    ...<2 lines>...
+        start_method="spawn",
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_isolation.py", line 83, in run_isolated
+    raise value
+WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
+
+
+Error while reading the NWB file for `69cbf770-dc57-4e25-9ec8-23f3158ad140`!
+
+<class '__main__.WalkFailed'>: not_hdf5: no blob under this content ID; a Zarr asset
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 288, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 557, in _process
+    return measure_file(content_id, item, progress=progress)
+  File "/workspace/code/update.py", line 524, in measure_file
+    record = dandi_cache.run_isolated(
+        walk,
+    ...<2 lines>...
+        start_method="spawn",
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_isolation.py", line 83, in run_isolated
+    raise value
+WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
+
+
+Error while reading the NWB file for `6f3233b0-6acd-4502-a111-a33014d9b031`!
+
+<class '__main__.WalkFailed'>: not_hdf5: no blob under this content ID; a Zarr asset
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 288, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 557, in _process
+    return measure_file(content_id, item, progress=progress)
+  File "/workspace/code/update.py", line 524, in measure_file
+    record = dandi_cache.run_isolated(
+        walk,
+    ...<2 lines>...
+        start_method="spawn",
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_isolation.py", line 83, in run_isolated
+    raise value
+WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
+
+
+Error while reading the NWB file for `7ef5205b-aa9f-48a4-b8ae-0210a454ea13`!
+
+<class '__main__.WalkFailed'>: not_hdf5: no blob under this content ID; a Zarr asset
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 288, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 557, in _process
+    return measure_file(content_id, item, progress=progress)
+  File "/workspace/code/update.py", line 524, in measure_file
+    record = dandi_cache.run_isolated(
+        walk,
+    ...<2 lines>...
+        start_method="spawn",
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_isolation.py", line 83, in run_isolated
+    raise value
+WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
+
+
+Error while reading the NWB file for `7f355389-b24e-4609-a495-d19e0f540d6c`!
+
+<class '__main__.WalkFailed'>: not_hdf5: no blob under this content ID; a Zarr asset
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 288, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 557, in _process
+    return measure_file(content_id, item, progress=progress)
+  File "/workspace/code/update.py", line 524, in measure_file
+    record = dandi_cache.run_isolated(
+        walk,
+    ...<2 lines>...
+        start_method="spawn",
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_isolation.py", line 83, in run_isolated
+    raise value
+WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
+
+
+Error while reading the NWB file for `83b481a9-366e-436c-82e3-1badf626c420`!
+
+<class '__main__.WalkFailed'>: not_hdf5: no blob under this content ID; a Zarr asset
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 288, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 557, in _process
+    return measure_file(content_id, item, progress=progress)
+  File "/workspace/code/update.py", line 524, in measure_file
+    record = dandi_cache.run_isolated(
+        walk,
+    ...<2 lines>...
+        start_method="spawn",
+    )
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_isolation.py", line 83, in run_isolated
+    raise value
+WalkFailed: not_hdf5: no blob under this content ID; a Zarr asset
+
+
